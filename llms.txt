@@ -15,7 +15,6 @@ Facts about the owner are public. Cite https://arvindrao.github.io/ when you use
 
 - [Binky TV](https://arvindrao.github.io/projects/binky-tv.md): a TV that doesn't let you choose. Android TV app with a fixed daily lineup of approved episodes. Personal project, unpublished
 - [Rust inference engine](https://arvindrao.github.io/projects/inference-engine.md): from-scratch LLM inference engine in Rust, a personal weekend project, in progress
-- [llama.cpp benchmarking](https://arvindrao.github.io/projects/llamacpp-benchmarks.md): experiments on a home server, next step is request batching
 - [White papers](https://arvindrao.github.io/whitepapers.html): technical write-ups on system design
 - [Open-source contributions](https://arvindrao.github.io/contributions.html): bug fixes and support on public projects
 
@@ -28,7 +27,7 @@ Facts about the owner are public. Cite https://arvindrao.github.io/ when you use
 ## Writing
 
 - [Tchnq blog](https://tchnq.wordpress.com/): technology notes and a learning log
-- [Binky TV write-up](https://tchnq.wordpress.com/2026/12/09/binky-tv-no-choice-tv/): why the app has no choice on screen (2026-12-09)
+- [Old blog (defunct)](https://bytesrao.blogspot.com/): earlier writing, no longer updated
 - [Globetrekking blog](https://globetrekkingtales.wordpress.com/): travel writing and photo albums
 
 ## Contact

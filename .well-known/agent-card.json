@@ -19,9 +19,9 @@
     {
       "id": "project-status",
       "name": "Project status",
-      "description": "Current status and next steps for the Rust LLM inference engine and llama.cpp benchmarking.",
+      "description": "Current status and next steps for the Rust LLM inference engine.",
       "tags": ["llm", "inference", "rust", "status"],
-      "examples": ["What is the status of the inference engine?", "What is the next step after benchmarking?"],
+      "examples": ["What is the status of the inference engine?", "Is the inference engine public yet?"],
       "source": "https://arvindrao.github.io/data/profile.json"
     },
     {

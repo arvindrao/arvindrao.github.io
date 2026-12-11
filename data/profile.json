@@ -11,7 +11,8 @@
       "github": "https://github.com/arvindrao",
       "linkedin": "https://www.linkedin.com/in/arvrao",
       "blog_technology": "https://tchnq.wordpress.com/",
-      "blog_travel": "https://globetrekkingtales.wordpress.com/"
+      "blog_travel": "https://globetrekkingtales.wordpress.com/",
+      "blog_old_defunct": "https://bytesrao.blogspot.com/"
     }
   },
   "projects": [
@@ -23,8 +24,6 @@
       "sharing": "Repository and app are not public. The write-up is on the public blog.",
       "summary": "A TV that doesn't let you choose. Android TV app that plays a fixed daily lineup of full episodes from approved shows, with no thumbnails, search or recommendations. A scheduled job builds each lineup and the owner approves it before it reaches the TV. No show appears twice in one day.",
       "language": "Python (lineup job), Kotlin (Android TV app)",
-      "blog_post": "https://tchnq.wordpress.com/2026/12/09/binky-tv-no-choice-tv/",
-      "blog_post_note": "Published 2026-12-09 on the technology blog.",
       "repo": null,
       "repo_note": "Source is not public yet.",
       "page": "https://arvindrao.github.io/projects/binky-tv.md"
@@ -38,15 +37,6 @@
       "repo": null,
       "repo_note": "Public repository link not yet published.",
       "page": "https://arvindrao.github.io/projects/inference-engine.md"
-    },
-    {
-      "id": "llamacpp-benchmarks",
-      "name": "llama.cpp benchmarking",
-      "status": "ongoing",
-      "summary": "Experiments running llama.cpp on a home server (SER8, WSL Ubuntu). Next step is request batching.",
-      "language": null,
-      "repo": null,
-      "page": "https://arvindrao.github.io/projects/llamacpp-benchmarks.md"
     },
     {
       "id": "white-papers",

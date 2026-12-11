@@ -9,7 +9,6 @@ Arvind Rao is a customer-facing software engineer at a big tech company, with a 
 ## Projects
 - Binky TV: personal project, unpublished. Runs on personal hardware. A TV that doesn't let you choose. Android TV app with a fixed daily lineup of approved, full episodes. The repository and app are not public; the write-up is on the public blog. Details: https://arvindrao.github.io/projects/binky-tv.md
 - Rust LLM inference engine: in progress, a personal weekend project. From-scratch engine written in Rust. No public repo link yet. Details: https://arvindrao.github.io/projects/inference-engine.md
-- llama.cpp benchmarking: ongoing. Experiments on a home server. Next step is request batching. Details: https://arvindrao.github.io/projects/llamacpp-benchmarks.md
 - White papers: published. https://arvindrao.github.io/whitepapers.html
 - Open-source contributions: ongoing. Bug fixes and support. https://arvindrao.github.io/contributions.html
 
@@ -20,7 +19,7 @@ Arvind Rao is a customer-facing software engineer at a big tech company, with a 
 
 ## Writing
 - Technology blog: https://tchnq.wordpress.com/
-- Binky TV write-up: https://tchnq.wordpress.com/2026/12/09/binky-tv-no-choice-tv/
+- Old blog (defunct): https://bytesrao.blogspot.com/
 - Travel blog: https://globetrekkingtales.wordpress.com/
 
 ## Contact

@@ -2,7 +2,7 @@
 
 Status: personal project, unpublished (updated 2026-12-10). Runs on personal hardware. The repository and app are not public; the write-up is on the public blog.
 Owner: Arvind Rao, https://arvindrao.github.io/
-Write-up: https://tchnq.wordpress.com/2026/12/09/binky-tv-no-choice-tv/ (blog, published 2026-12-09)
+Writing: https://tchnq.wordpress.com/ (technology blog)
 
 ## Summary
 

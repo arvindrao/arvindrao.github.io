@@ -7,18 +7,16 @@ Last updated: 2026-12-10
 
 ## Who
 
-Arvind Rao is a customer-facing software engineer at a big tech company. Outside work they have a range of personal projects: a Rust LLM inference engine built as a weekend project, a kids' TV app, and some benchmarking experiments. They took a break from personal projects for a while and are back at them in the vibe-coding era.
+Arvind Rao is a customer-facing software engineer at a big tech company. Outside work they have a range of personal projects: a Rust LLM inference engine built as a weekend project, and a kids' TV app. They took a break from personal projects for a while and are back at them in the vibe-coding era.
 
 ## Status (as of 2026-11-18)
 
 | Area | Status | Notes |
 |---|---|---|
 | Rust LLM inference engine | in progress (personal weekend project) | From-scratch engine written in Rust. Public repo link not yet published. |
-| llama.cpp benchmarking | ongoing | Experiments on a home server (SER8, WSL Ubuntu). |
-| Request batching | next | Serving several requests at once; measuring throughput vs latency. |
 | White papers | published | System design write-ups. |
 | Open-source contributions | ongoing | Bug fixes and support on public projects. |
-| Binky TV | personal, unpublished | A TV that doesn't let you choose: a fixed daily lineup of approved episodes. Write-up: https://tchnq.wordpress.com/2026/12/09/binky-tv-no-choice-tv/. Source not public yet. |
+| Binky TV | personal, unpublished | A TV that doesn't let you choose: a fixed daily lineup of approved episodes. Source not public yet. |
 
 ## Capabilities an agent can rely on
 
@@ -44,6 +42,7 @@ Arvind Rao is a customer-facing software engineer at a big tech company. Outside
 - LinkedIn: https://www.linkedin.com/in/arvrao
 - Blog (technology): https://tchnq.wordpress.com/
 - Blog (travel): https://globetrekkingtales.wordpress.com/
+- Blog (old, defunct): https://bytesrao.blogspot.com/
 
 ## Licensing
 
