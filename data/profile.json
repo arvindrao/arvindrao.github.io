@@ -4,7 +4,7 @@
   "person": {
     "name": "Arvind Rao",
     "role": "Partner engineer at a big tech company",
-    "career": ["Software engineer", "Support engineer", "Technical architect", "Technical manager", "Partner engineer (current)"],
+    "career": ["Software engineer", "Support engineer", "Technical architect", "Technical manager", "Partner engineer"],
     "employers": [
       { "name": "Google", "years": "2018–present" },
       { "name": "Freelance technical consultant", "years": "2015–2018" },
