@@ -8,7 +8,7 @@
 <link href='http://fonts.googleapis.com/css?family=Architects+Daughter' rel='stylesheet' type='text/css'>
 <link rel="stylesheet" type="text/css" href="styles/globetrekstyle.css" />
 
-<script type="text/javascript" src="scripts/jquery-1.6.3.min.js"></script>
+<script type="text/javascript" src="scripts/jquery-3.7.1.min.js"></script>
 <script type="text/javascript" src="scripts/modernizr.custom.27572.js"></script>
 <script type="text/javascript">
 $(document).ready(function(){
@@ -18,7 +18,7 @@ $(document).ready(function(){
 	//flag indicates whether an image has been zoomed
 	var zoomed=false;
 
-	var numOfPages=$("#book > page").size();
+	var numOfPages=$("#book > page").length;
 	
 	var i;
 	var x;
