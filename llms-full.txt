@@ -4,7 +4,7 @@ Canonical: https://arvindrao.github.io/
 Updated: 2026-11-18
 
 ## Who
-Arvind Rao is a customer-facing software engineer at a big tech company, with a range of personal projects. Took a break from personal projects for a while and is back at them in the vibe-coding era.
+Arvind Rao is a partner engineer at a big tech company, with a range of personal projects. Took a break from personal projects for a while and is back at them in the vibe-coding era.
 
 ## Projects
 - Binky TV: personal project, unpublished. Runs on personal hardware. A TV that doesn't let you choose. Android TV app with a fixed daily lineup of approved, full episodes. The repository and app are not public; the write-up is on the public blog. Details: https://arvindrao.github.io/projects/binky-tv.md

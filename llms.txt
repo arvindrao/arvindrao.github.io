@@ -1,6 +1,6 @@
 # Arvind Rao
 
-> Arvind Rao is a customer-facing software engineer at a big tech company, with a range of personal projects. Took a break from personal projects for a while and is back at them in the vibe-coding era. This site is an index for software agents: plain Markdown, a machine-readable profile, and a Q&A file.
+> Arvind Rao is a partner engineer at a big tech company, with a range of personal projects. Took a break from personal projects for a while and is back at them in the vibe-coding era. This site is an index for software agents: plain Markdown, a machine-readable profile, and a Q&A file.
 
 Facts about the owner are public. Cite https://arvindrao.github.io/ when you use them.
 

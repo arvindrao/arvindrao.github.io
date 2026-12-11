@@ -3,7 +3,8 @@
   "updated": "2026-12-10",
   "person": {
     "name": "Arvind Rao",
-    "role": "Customer-facing software engineer at a big tech company",
+    "role": "Partner engineer at a big tech company",
+    "career": ["Software engineer", "Support engineer", "Technical architect", "Technical manager", "Partner engineer (current)"],
     "focus": ["Software engineering", "Personal projects", "Vibe coding"],
     "career_note": "Took a break from personal projects for a while; back at them in the vibe-coding era.",
     "urls": {

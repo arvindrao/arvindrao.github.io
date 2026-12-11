@@ -1,6 +1,6 @@
 {
-  "name": "Arvind Rao: software engineer and personal projects",
-  "description": "Public agent card for Arvind Rao, a customer-facing software engineer at a big tech company with a range of personal projects. Answers factual questions about projects, status and writing, and points to primary sources.",
+  "name": "Arvind Rao: partner engineer and personal projects",
+  "description": "Public agent card for Arvind Rao, a partner engineer at a big tech company with a range of personal projects. Answers factual questions about projects, status and writing, and points to primary sources.",
   "url": "https://arvindrao.github.io/",
   "documentationUrl": "https://arvindrao.github.io/llms.txt",
   "version": "1.0.0",

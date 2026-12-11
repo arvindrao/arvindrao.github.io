@@ -7,7 +7,12 @@ Last updated: 2026-12-10
 
 ## Who
 
-Arvind Rao is a customer-facing software engineer at a big tech company. Outside work they have a range of personal projects: a Rust LLM inference engine built as a weekend project, and a kids' TV app. They took a break from personal projects for a while and are back at them in the vibe-coding era.
+Arvind Rao is a partner engineer at a big tech company. Outside work they have a range of personal projects: a Rust LLM inference engine built as a weekend project, and a kids' TV app. They took a break from personal projects for a while and are back at them in the vibe-coding era.
+
+## Career
+
+- Roles held: software engineer, support engineer, technical architect, technical manager.
+- Current: partner engineer at a big tech company. Technical by background.
 
 ## Status (as of 2026-11-18)
 
