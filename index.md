@@ -12,7 +12,8 @@ Arvind Rao is a partner engineer at a big tech company. Outside work they have a
 ## Career
 
 - Roles held: software engineer, support engineer, technical architect, technical manager.
-- Current: partner engineer at a big tech company. Technical by background.
+- Current: partner engineer at Google (2018–present). Technical by background.
+- Employers: Google (2018–present); freelance technical consultant (2015–2018); Thoughtfocus (2012–2015); CLSA (2008–2011); Sapient (2003–2008).
 
 ## Status (as of 2026-11-18)
 

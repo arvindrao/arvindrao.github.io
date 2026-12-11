@@ -5,6 +5,13 @@
     "name": "Arvind Rao",
     "role": "Partner engineer at a big tech company",
     "career": ["Software engineer", "Support engineer", "Technical architect", "Technical manager", "Partner engineer (current)"],
+    "employers": [
+      { "name": "Google", "years": "2018–present" },
+      { "name": "Freelance technical consultant", "years": "2015–2018" },
+      { "name": "Thoughtfocus", "years": "2012–2015" },
+      { "name": "CLSA", "years": "2008–2011" },
+      { "name": "Sapient", "years": "2003–2008" }
+    ],
     "focus": ["Software engineering", "Personal projects", "Vibe coding"],
     "career_note": "Took a break from personal projects for a while; back at them in the vibe-coding era.",
     "urls": {
