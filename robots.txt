@@ -1,0 +1,6 @@
+# Agents and crawlers are welcome.
+User-agent: *
+Allow: /
+
+# Agent entry points
+Sitemap: https://arvindrao.github.io/sitemap.xml

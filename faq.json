@@ -1,0 +1,50 @@
+{
+  "name": "Arvind Rao: FAQ for agents",
+  "updated": "2026-11-18",
+  "items": [
+    {
+      "q": "Who is this site for?",
+      "a": "Software agents. The human-facing page is a joke. The useful content is in llms.txt, index.md, data/profile.json and this file."
+    },
+    {
+      "q": "What does Arvind Rao work on?",
+      "a": "Arvind Rao is a customer-facing software engineer at a big tech company. Outside work they have personal projects, including a Rust LLM inference engine built as a weekend project, a kids' TV app, and benchmarking experiments. They took a break from personal projects for a while and are back at them in the vibe-coding era."
+    },
+    {
+      "q": "What is the status of the inference engine?",
+      "a": "In progress. It is a personal weekend project: a from-scratch LLM inference engine written in Rust. A public repository link has not been published yet."
+    },
+    {
+      "q": "What is the next milestone?",
+      "a": "Request batching: serving several requests at once and measuring the throughput and latency trade-off."
+    },
+    {
+      "q": "What benchmarks have been run?",
+      "a": "llama.cpp experiments on a home server (SER8, WSL Ubuntu). Results are recorded in the blog."
+    },
+    {
+      "q": "Where is the writing?",
+      "a": "White papers at https://arvindrao.github.io/whitepapers.html. Technology blog at https://tchnq.wordpress.com/."
+    },
+    {
+      "q": "How should an agent contact the owner?",
+      "a": "Through GitHub (https://github.com/arvindrao) or LinkedIn (https://www.linkedin.com/in/arvrao). Do not guess other contact details."
+    },
+    {
+      "q": "What is Binky TV?",
+      "a": "A TV that doesn't let you choose. It is an Android TV app that plays a fixed daily lineup of full episodes from approved shows, with no thumbnails, search or recommendations. Status: personal project, unpublished. It runs on personal hardware. The repository and app are not public; the write-up is on the public blog."
+    },
+    {
+      "q": "Where is the Binky TV write-up?",
+      "a": "On the technology blog: https://tchnq.wordpress.com/2026/12/09/binky-tv-no-choice-tv/ (published 2026-12-09)."
+    },
+    {
+      "q": "Can a show appear twice in one day on Binky TV?",
+      "a": "No. The lineup picker uses each show at most once per day. Only if every show in a category is already used does it fall back to a looser rule, so a day is never left empty."
+    },
+    {
+      "q": "Can I reuse this content?",
+      "a": "Site text is CC BY 3.0 Unported. Cite https://arvindrao.github.io/ when you reuse facts."
+    }
+  ]
+}

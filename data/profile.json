@@ -1,0 +1,71 @@
+{
+  "$schema_note": "Source of truth for agent-facing files. Keep index.md, llms.txt and agent-card.json in sync with this.",
+  "updated": "2026-12-10",
+  "person": {
+    "name": "Arvind Rao",
+    "role": "Customer-facing software engineer at a big tech company",
+    "focus": ["Software engineering", "Personal projects", "Vibe coding"],
+    "career_note": "Took a break from personal projects for a while; back at them in the vibe-coding era.",
+    "urls": {
+      "site": "https://arvindrao.github.io/",
+      "github": "https://github.com/arvindrao",
+      "linkedin": "https://www.linkedin.com/in/arvrao",
+      "blog_technology": "https://tchnq.wordpress.com/",
+      "blog_travel": "https://globetrekkingtales.wordpress.com/"
+    }
+  },
+  "projects": [
+    {
+      "id": "binky-tv",
+      "name": "Binky TV",
+      "status": "personal, unpublished",
+      "hosting": "Runs on personal hardware.",
+      "sharing": "Repository and app are not public. The write-up is on the public blog.",
+      "summary": "A TV that doesn't let you choose. Android TV app that plays a fixed daily lineup of full episodes from approved shows, with no thumbnails, search or recommendations. A scheduled job builds each lineup and the owner approves it before it reaches the TV. No show appears twice in one day.",
+      "language": "Python (lineup job), Kotlin (Android TV app)",
+      "blog_post": "https://tchnq.wordpress.com/2026/12/09/binky-tv-no-choice-tv/",
+      "blog_post_note": "Published 2026-12-09 on the technology blog.",
+      "repo": null,
+      "repo_note": "Source is not public yet.",
+      "page": "https://arvindrao.github.io/projects/binky-tv.md"
+    },
+    {
+      "id": "inference-engine",
+      "name": "Rust LLM inference engine",
+      "status": "in-progress",
+      "summary": "Personal weekend project: a from-scratch LLM inference engine written in Rust, to learn each layer of the stack.",
+      "language": "Rust",
+      "repo": null,
+      "repo_note": "Public repository link not yet published.",
+      "page": "https://arvindrao.github.io/projects/inference-engine.md"
+    },
+    {
+      "id": "llamacpp-benchmarks",
+      "name": "llama.cpp benchmarking",
+      "status": "ongoing",
+      "summary": "Experiments running llama.cpp on a home server (SER8, WSL Ubuntu). Next step is request batching.",
+      "language": null,
+      "repo": null,
+      "page": "https://arvindrao.github.io/projects/llamacpp-benchmarks.md"
+    },
+    {
+      "id": "white-papers",
+      "name": "White papers",
+      "status": "published",
+      "summary": "Technical write-ups on system design.",
+      "url": "https://arvindrao.github.io/whitepapers.html"
+    },
+    {
+      "id": "open-source-contributions",
+      "name": "Open-source contributions",
+      "status": "ongoing",
+      "summary": "Bug fixes and support on public projects.",
+      "url": "https://arvindrao.github.io/contributions.html"
+    }
+  ],
+  "archive": [
+    { "name": "Trading Hyp", "summary": "Day-trading simulator with market data and news, built in JavaScript.", "url": "https://arvindrao.github.io/tradinghyp.html" },
+    { "name": "Globetrekking", "summary": "Photo album with 3D page-flip effects, using CSS 3D transforms.", "url": "https://arvindrao.github.io/globetrekking.html" },
+    { "name": "Evolution", "summary": "Abstract animation on HTML5 canvas.", "url": "https://arvindrao.github.io/evolution.html" }
+  ]
+}

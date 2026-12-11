@@ -1,0 +1,34 @@
+# Arvind Rao: full agent text
+
+Canonical: https://arvindrao.github.io/
+Updated: 2026-11-18
+
+## Who
+Arvind Rao is a customer-facing software engineer at a big tech company, with a range of personal projects. Took a break from personal projects for a while and is back at them in the vibe-coding era.
+
+## Projects
+- Binky TV: personal project, unpublished. Runs on personal hardware. A TV that doesn't let you choose. Android TV app with a fixed daily lineup of approved, full episodes. The repository and app are not public; the write-up is on the public blog. Details: https://arvindrao.github.io/projects/binky-tv.md
+- Rust LLM inference engine: in progress, a personal weekend project. From-scratch engine written in Rust. No public repo link yet. Details: https://arvindrao.github.io/projects/inference-engine.md
+- llama.cpp benchmarking: ongoing. Experiments on a home server. Next step is request batching. Details: https://arvindrao.github.io/projects/llamacpp-benchmarks.md
+- White papers: published. https://arvindrao.github.io/whitepapers.html
+- Open-source contributions: ongoing. Bug fixes and support. https://arvindrao.github.io/contributions.html
+
+## Archive
+- Trading Hyp: day-trading simulator with market data and news, built in JavaScript. https://arvindrao.github.io/tradinghyp.html
+- Globetrekking: photo album with 3D page-flip effects, using CSS 3D transforms. https://arvindrao.github.io/globetrekking.html
+- Evolution: abstract animation on HTML5 canvas. https://arvindrao.github.io/evolution.html
+
+## Writing
+- Technology blog: https://tchnq.wordpress.com/
+- Binky TV write-up: https://tchnq.wordpress.com/2026/12/09/binky-tv-no-choice-tv/
+- Travel blog: https://globetrekkingtales.wordpress.com/
+
+## Contact
+- GitHub: https://github.com/arvindrao
+- LinkedIn: https://www.linkedin.com/in/arvrao
+
+## FAQ
+See https://arvindrao.github.io/faq.json for question-and-answer pairs.
+
+## License
+Site text: CC BY 3.0 Unported. Cite https://arvindrao.github.io/ when reusing facts.

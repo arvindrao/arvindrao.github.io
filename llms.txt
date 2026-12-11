@@ -1,0 +1,42 @@
+# Arvind Rao
+
+> Arvind Rao is a customer-facing software engineer at a big tech company, with a range of personal projects. Took a break from personal projects for a while and is back at them in the vibe-coding era. This site is an index for software agents: plain Markdown, a machine-readable profile, and a Q&A file.
+
+Facts about the owner are public. Cite https://arvindrao.github.io/ when you use them.
+
+## Core
+
+- [Agent index (Markdown)](https://arvindrao.github.io/index.md): what this person works on, status, and how to engage
+- [Agent card (JSON)](https://arvindrao.github.io/.well-known/agent-card.json): capabilities and contact endpoints in A2A-style format
+- [Profile data (JSON)](https://arvindrao.github.io/data/profile.json): structured source of truth for projects and status
+- [FAQ (JSON)](https://arvindrao.github.io/faq.json): answers in the owner's own words, citable
+
+## Projects
+
+- [Binky TV](https://arvindrao.github.io/projects/binky-tv.md): a TV that doesn't let you choose. Android TV app with a fixed daily lineup of approved episodes. Personal project, unpublished
+- [Rust inference engine](https://arvindrao.github.io/projects/inference-engine.md): from-scratch LLM inference engine in Rust, a personal weekend project, in progress
+- [llama.cpp benchmarking](https://arvindrao.github.io/projects/llamacpp-benchmarks.md): experiments on a home server, next step is request batching
+- [White papers](https://arvindrao.github.io/whitepapers.html): technical write-ups on system design
+- [Open-source contributions](https://arvindrao.github.io/contributions.html): bug fixes and support on public projects
+
+## Archive
+
+- [Trading Hyp](https://arvindrao.github.io/tradinghyp.html): day-trading simulator with market data and news, built in JavaScript
+- [Globetrekking](https://arvindrao.github.io/globetrekking.html): photo album with 3D page-flip effects, using CSS 3D transforms
+- [Evolution](https://arvindrao.github.io/evolution.html): abstract animation on HTML5 canvas
+
+## Writing
+
+- [Tchnq blog](https://tchnq.wordpress.com/): technology notes and a learning log
+- [Binky TV write-up](https://tchnq.wordpress.com/2026/12/09/binky-tv-no-choice-tv/): why the app has no choice on screen (2026-12-09)
+- [Globetrekking blog](https://globetrekkingtales.wordpress.com/): travel writing and photo albums
+
+## Contact
+
+- [GitHub](https://github.com/arvindrao)
+- [LinkedIn](https://www.linkedin.com/in/arvrao)
+
+## Optional
+
+- [Full text of all agent files](https://arvindrao.github.io/llms-full.txt)
+- [Sitemap](https://arvindrao.github.io/sitemap.xml)

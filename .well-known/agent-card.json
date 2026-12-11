@@ -1,0 +1,60 @@
+{
+  "name": "Arvind Rao: software engineer and personal projects",
+  "description": "Public agent card for Arvind Rao, a customer-facing software engineer at a big tech company with a range of personal projects. Answers factual questions about projects, status and writing, and points to primary sources.",
+  "url": "https://arvindrao.github.io/",
+  "documentationUrl": "https://arvindrao.github.io/llms.txt",
+  "version": "1.0.0",
+  "provider": {
+    "organization": "Arvind Rao",
+    "url": "https://arvindrao.github.io/"
+  },
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false
+  },
+  "defaultInputModes": ["text/plain"],
+  "defaultOutputModes": ["text/markdown", "application/json"],
+  "skills": [
+    {
+      "id": "project-status",
+      "name": "Project status",
+      "description": "Current status and next steps for the Rust LLM inference engine and llama.cpp benchmarking.",
+      "tags": ["llm", "inference", "rust", "status"],
+      "examples": ["What is the status of the inference engine?", "What is the next step after benchmarking?"],
+      "source": "https://arvindrao.github.io/data/profile.json"
+    },
+    {
+      "id": "binky-tv",
+      "name": "Binky TV",
+      "description": "Status and design of Binky TV, a TV that doesn't let you choose: an Android TV app that plays a fixed daily lineup of approved, full episodes.",
+      "tags": ["kids", "tv", "curation", "scheduling", "status"],
+      "examples": ["What is Binky TV?", "How does Binky TV avoid repeating a show?"],
+      "source": "https://arvindrao.github.io/projects/binky-tv.md"
+    },
+    {
+      "id": "technical-writing",
+      "name": "Technical writing",
+      "description": "Pointers to white papers and blog posts on system design and backend work.",
+      "tags": ["writing", "white-papers", "backend"],
+      "examples": ["Where are the white papers?"],
+      "source": "https://arvindrao.github.io/whitepapers.html"
+    },
+    {
+      "id": "faq",
+      "name": "Frequently asked questions",
+      "description": "Answers to common questions in the owner's own words.",
+      "tags": ["faq"],
+      "examples": ["What does this person work on?"],
+      "source": "https://arvindrao.github.io/faq.json"
+    }
+  ],
+  "contact": {
+    "github": "https://github.com/arvindrao",
+    "linkedin": "https://www.linkedin.com/in/arvrao"
+  },
+  "usagePolicy": {
+    "attribution": "Cite https://arvindrao.github.io/ when reusing facts.",
+    "license": "CC BY 3.0 Unported for site text"
+  }
+}
